@@ -1,6 +1,6 @@
-# pTRPred — configurable lead-time and sensitivity analysis
+# pTRPred — Grid Results
 
-The aligned results for the 5 methods(Temperature, SVD, KPCA, ARIMA and ARIMAX). The original plotting style
+The aligned results for the 5 methods(Temperature, SVD, KPCA, ARIMA and ARIMAX) across different hyperparameter combinations. The original plotting style
 and the original scores have not been changed. No new model fitting or score
 training is required. Python 3.10+, for different target tempertures which can be tuned.
 
