@@ -1,0 +1,22 @@
+{
+  "source": "user uploaded T_result.zip historical window100 score exports",
+  "signal": "temperature",
+  "score_column": "detected_value_rt",
+  "export_window_observations": 100,
+  "export_window_status": "confirmed by filename and repository README",
+  "slope_lengths_candidate": [5, 100],
+  "slope_range_status": "inferred from 96-vote denominator and consecutive-window implementation",
+  "legacy_ma_minimum_compatible_observations": 21,
+  "legacy_ma_status": "inferred minimum compatible with 96*21 score lattice; historical generation code unavailable; actual alignment and longer multiples not established",
+  "additional_ma_observations": 0,
+  "warmup_candidate_observations": 200,
+  "warmup_status": "inferred from earliest departure from 1/96 lattice; exact logic unverified",
+  "positive_alert_threshold": 0.3,
+  "reference_temperature_C": 60,
+  "index_base": 0,
+  "seconds_per_index_nominal": 0.1,
+  "cohort": "expert label=1 and first recorded temperature>=60C",
+  "no_alert_lead_time": null,
+  "no_arbitrary_lead_filter": true,
+  "preceding_causal_replay_distinct_not_used_here": {"slope_lower":30,"slope_upper":60,"smoothing_h":30,"threshold":0.1,"evaluation":"peak1000 low60 exception"}
+}

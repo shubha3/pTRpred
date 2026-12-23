@@ -1,0 +1,119 @@
+dataset_name,label,severity,group,max_temperature_C
+1500mAh1-100S0C,1,2,Lab/Generic,92.857
+1500mAh1-20S0C,1,2,Lab/Generic,83.961
+1500mAh1-40S0C,0,2,Lab/Generic,92.176
+1500mAh1-60S0C,1,2,Lab/Generic,93.196
+1500mAh1-80S0C,1,2,Lab/Generic,93.127
+1500mAh2-100S0C,1,2,Lab/Generic,93.008
+1500mAh2-20S0C,1,2,Lab/Generic,72.249
+1500mAh2-40S0C,1,2,Lab/Generic,81.056
+1500mAh2-60S0C,1,2,Lab/Generic,99.382
+1500mAh2-80S0C,1,2,Lab/Generic,97.468
+1500mAh3-100S0C,1,2,Lab/Generic,102.127
+1500mAh3-20S0C,1,2,Lab/Generic,81.358
+1500mAh3-40S0C,1,2,Lab/Generic,95.373
+1500mAh3-60S0C,1,2,Lab/Generic,99.129
+1500mAh3-80S0C,1,2,Lab/Generic,95.795
+2000mAh1-100S0C,1,3,Lab/Generic,83.699
+2000mAh1-20S0C,1,2,Lab/Generic,93.149
+2000mAh1-40S0C,1,2,Lab/Generic,86.549
+2000mAh1-60S0C,1,3,Lab/Generic,67.765
+2000mAh1-80S0C,1,3,Lab/Generic,74.759
+2000mAh2-100S0C,1,3,Lab/Generic,72.513
+2000mAh2-20S0C,1,2,Lab/Generic,81.492
+2000mAh2-40S0C,1,2,Lab/Generic,87.564
+2000mAh2-60S0C,1,3,Lab/Generic,66.669
+2000mAh2-80S0C,1,3,Lab/Generic,59.503
+500mAh1-100S0C,1,2,Lab/Generic,77.753
+500mAh1-20S0C,2,2,Lab/Generic,48.749
+500mAh1-40S0C,2,2,Lab/Generic,63.111
+500mAh1-60S0C,1,2,Lab/Generic,92.944
+500mAh1-80S0C,1,2,Lab/Generic,95.381
+500mAh2-100S0C,1,2,Lab/Generic,84.331
+500mAh2-20S0C,1,2,Lab/Generic,62.223
+500mAh2-40S0C,1,2,Lab/Generic,90.343
+500mAh2-60S0C,1,2,Lab/Generic,83.152
+500mAh2-80S0C,1,2,Lab/Generic,75.258
+500mAh3-100S0C,1,2,Lab/Generic,88.944
+500mAh3-20S0C,0,2,Lab/Generic,79.9
+500mAh3-40S0C,1,2,Lab/Generic,78.071
+500mAh3-60S0C,0,2,Lab/Generic,83.985
+500mAh3-80S0C,1,2,Lab/Generic,82.976
+LCO-LP-6400mAh-100SOC-cell1,1,7,Lab/Custom,150.2427
+LCO-LP-6400mAh-100SOC-cell2,1,7,Lab/Custom,150.2427
+LCO-LP-6400mAh-80SOC-Cell3,1,7,Lab/Custom,150.2427
+LCO-LP6400mAh-80SOC-cell4,1,7,Lab/Custom,150.2427
+LFP10Ah-60SOC-Cell17,0,3,Commercial (LFP),53.6833
+OE-10AHr-NMC-40SOC-Cell4,1,3,Commercial (NMC),64.6642681818182
+OE-10Ahr-NMC-0SOC-cell1,2,4,Commercial (NMC),99.68013
+OE-10Ahr-NMC-0SOC-cell2,2,3,Commercial (NMC),92.3611998507463
+OE-10Ahr-NMC-100SOC-cell10,2,7,Commercial (NMC),150.2427
+OE-10Ahr-NMC-100SOC-cell11,1,7,Commercial (NMC),150.2427
+OE-10Ahr-NMC-40SOC-cell1,1,4,Commercial (NMC),75.3428876865671
+OE-10Ahr-NMC-70SOC-cell6,1,7,Commercial (NMC),150.2427
+OE-10Ahr-NMC-70SOC-cell7,1,7,Commercial (NMC),150.2427
+OE-10Ahr-NMC-80SOC-Cell9,1,7,Commercial (NMC),150.2427
+OE-10Ahr-NMC-80SOC-cell8,1,7,Commercial (NMC),150.2427
+OE-LCO-6270mAh-40SOC,2,4,Commercial (LCO),60.4581304
+OE-LCO-6340mAh-0SOC,2,1,Commercial (LCO),105.833826732673
+OE-LCO-6400mAh-20SOC,1,3,Commercial (LCO),78.0464229411765
+OE-LCO-6470mAh-60SOC,1,6,Commercial (LCO),150.2427
+OE-LCO-6490mAh-60SOC,1,4,Commercial (LCO),53.4084868656716
+OE-LCO-6500mAh-20SOC,1,3,Commercial (LCO),97.4065937373738
+OE-LCO-6500mAh-40SOC,1,4,Commercial (LCO),60.147966
+OE-LCO-6550mAh-20SOC,1,3,Commercial (LCO),78.7817328
+OE-LCO-6560mAh-0SOC,1,3,Commercial (LCO),133.874905882353
+OE-LFP-cell14-60SOC-10Ah,1,2,Commercial (LFP),56.1444265671642
+OE-LFP10Ah-0SOC-cell10,1,2,Commercial (LFP),42.66866
+OE-LFP10Ah-0SOC-cell9,1,2,Commercial (LFP),51.22772
+OE-LFP10Ah-100SOC-cell1,0,3,Commercial (LFP),48.47368
+OE-LFP10Ah-100SOC-cell12,0,3,Commercial (LFP),51.25121
+OE-LFP10Ah-100SOC-cell2,0,2,Commercial (LFP),45.22361
+OE-LFP10Ah-20SOC,1,2,Commercial (LFP),49.3915429323308
+OE-LFP10Ah-40SOC-cell7,1,2,Commercial (LFP),57.59005
+OE-LFP10Ah-40SOC-cell8,1,3,Commercial (LFP),97.76741
+OE-LFP10Ah-60SOC,0,2,Commercial (LFP),81.8066958
+OE-LFP10Ah-70SOC-cell5,0,2,Commercial (LFP),54.06875
+OE-LFP10Ah-70SOC-cell6,0,2,Commercial (LFP),41.33279
+OE-LFP10Ah-80SOC-Cell15,1,2,Commercial (LFP),53.65614
+OE-LFP10Ah-80SOC-cell13,2,3,Commercial (LFP),68.1922936090226
+OE-LFP10Ah-80SOC-cell3,0,3,Commercial (LFP),53.53308
+OE-LFP10Ah-80SOC-cell4,0,3,Commercial (LFP),48.9299
+OE-NMC10Ah-20SOC,0,3,Commercial (NMC),47.160504477612
+OE-NMC10Ah-20SOC-cell2,1,3,Commercial (NMC),59.7158746268657
+OE-NMC10Ah-45SOC,1,4,Commercial (NMC),46.2537032
+OE-NMC10Ah-45SOC-cell2,1,4,Commercial (NMC),60.2717
+OE-NMC10Ah-50SOC,1,7,Commercial (NMC),150.2427
+OE-NMC10Ah-60SOC,1,7,Commercial (NMC),150.2427
+Soetria-80SOC-cell3,1,7,Soteria,150.2427
+Soetria-Control-45SOC-cell1,1,6,Soteria (Control),150.2427
+Sorteria-100SOC-cell1,0,1,Soteria,27.1333094
+Sorteria-100SOC-cell2,0,1,Soteria,26.437735
+Sorteria-Control-100SOC-cell1,1,7,Soteria (Control),150.2427
+Sorteria-Control-100SOC-cell2,1,7,Soteria (Control),150.2427
+Sorteria-Control-60SOC-cell1,1,7,Soteria (Control),150.2427
+Sorteria-control-20SOC-cell1,1,5,Soteria (Control),144.911154
+Sorteria-control-40SOC-cell2,1,6,Soteria (Control),150.2427
+Soteria-Control-0SOC-cell1,1,3,Soteria (Control),123.027727272727
+Soteria-Control-5010mAh-20SOC,1,4,Soteria (Control),150.2427
+Soteria-Control-5030mAh-10SOC,1,3,Soteria (Control),136.57076
+Soteria-Control-50SOC,1,4,Soteria (Control),105.574554545455
+Soteria-Control-5100mAh-55SOC,1,6,Soteria (Control),150.2427
+Soteria-Control-5120mAh-50SOC,1,4,Soteria (Control),150.2427
+Soteria-SCC-20SOC-5180mAh,0,1,Soteria,25.186383939394
+Soteria-SCC-4160mAh-100SOC-8mm,0,1,Soteria,27.9762128
+Soteria-SCC-4630mAh-10SOC,0,1,Soteria,25.5243874
+Soteria-SCC-4700mAh-100SOC-12mm,2,1,Soteria,26.8245950746269
+Soteria-SCC-4720mAh-40SOC,0,1,Soteria,27.3664571287129
+Soteria-SCC-4870mah-0SOC,0,1,Soteria,24.9887411
+Soteria-SCC-5050mAhr-100SOC,0,1,Soteria,28.9725712
+Soteria-SCC-5070-70SOC,0,1,Soteria,26.7433282089552
+Soteria-SCC-5080mAh-20SOC,0,1,Soteria,27.014672020202
+Soteria-SCC-5170mAh-60SOC,0,1,Soteria,25.7439973134328
+Soteria-SCC-60SOC-cell1,0,1,Soteria,28.3165158585859
+Soteria-SCC-80SOC-cell1,0,1,Soteria,29.9561745454545
+Soteria-SCC-90SOC-cell1,0,1,Soteria,30.7614012
+Soteria-control-10SOC-cell1,1,4,Soteria (Control),134.898458415842
+Soteria-control-30SOC-cell1,1,5,Soteria (Control),146.177418181818
+Soteria-control-30SOC-cell2,1,5,Soteria (Control),133.94492238806
+Soteria-control-5100mAh-50SOC,1,6,Soteria (Control),150.2427

@@ -1,0 +1,4 @@
+reference_C,significance,n_tests,n_definitive,n_positive,all_reference_observed,all_full_record_reached,positive_full_record_reached,positive_reference_observed,positive_reference_outside_export,positive_reference_not_reached,early_detections,at_or_after_reference,no_threshold_crossing,early_fraction_observed_reference,mean_lead_s,median_lead_s
+50,0.3,118,109,82,94,94,79,79,0,3,71,7,1,0.898734177215,11.6253521127,10.6
+60,0.3,118,109,82,83,83,72,72,0,10,71,0,1,0.986111111111,16.5295774648,14.6
+70,0.3,118,109,82,69,74,66,62,4,16,61,0,1,0.983870967742,19.6983606557,14.7
