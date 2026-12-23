@@ -2,7 +2,7 @@
 
 Two independent, runnable post-processing scripts. The original plotting style
 and the original scores have not been changed. No new model fitting or score
-training is required. Python 3.10+.
+training is required. Python 3.10+, for different target tempertures which can be tuned.
 
 ```bash
 pip install -r requirements.txt
